@@ -4,12 +4,12 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Batteriespeicher',de,Energiewende,#88ff88,#88ff88,3,0.5230811558737499
 'Kernfusion',de,Energiewende,#88ff88,#88ff88,1,0.414225011664732
 'Dunkelflaute',de,Energiewende,#88ff88,#88ff88,1,0.3693947909511478
-'Bioenergie',de,Energiewende,#88ff88,#88ff88,1,0.3583698343386
 'Geoengineering',de,Geo_Engineering,#00ffff,#00ffff,1,0.3469923400583125
 'Lithium Energiewende',de,Energiewende,#88ff88,#88ff88,1,0.323979666903094
 'Verkehrswende',de,Verkehrswende,#8888ff,#8888ff,1,0.3208092604250468
 'Batterieproduktion',de,Energiewende,#88ff88,#88ff88,1,0.3133932458765936
 'fossile Brennstoffe',de,Energiewende,#88ff88,#88ff88,2,0.305559828955516
+'Bioenergie',de,Energiewende,#88ff88,#88ff88,1,0.30491438918781
 'Ökologie Klimawandel',de,Oekologie,#88ffff,#88ffff,1,0.2788264930058565
 'Spitzenlast Energiewende',de,Energiewende,#88ff88,#88ff88,1,0.257745946165203
 'Klimawandel',de,Klimawandel,#ff0000,#ff0000,3,0.2371006373278845
@@ -23,7 +23,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Stromspeicher Energiewende',de,Energiewende,#88ff88,#88ff88,1,0.1705313343910755
 'fossile Subventionen',de,Energiewende,#88ff88,#88ff88,1,0.1636130823258447
 'Wasserversorgung Klimawandel',de,Wasserversorgung,#ffffff,#ffffff,1,0.1590496869321835
-'Batteriegroßspeicher',de,Energiewende,#88ff88,#88ff88,1,0.15845342028334708
+'Batteriegroßspeicher',de,Energiewende,#88ff88,#88ff88,1,0.158453420283347
 'erneuerbare Energien Energiewende',de,Energiewende,#88ff88,#88ff88,2,0.1542252074082072
 'Klimaextreme Klimawandel',de,Klimaextreme,#0000ff,#0000ff,1,0.1518002658650417
 'Wasserstoff Energiewende',de,Energiewende,#88ff88,#88ff88,1,0.1514690218922877
