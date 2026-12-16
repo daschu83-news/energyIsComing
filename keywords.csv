@@ -4,12 +4,12 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Batteriespeicher',de,Energiewende,#88ff88,#88ff88,3,0.5230811558737499
 'Kernfusion',de,Energiewende,#88ff88,#88ff88,1,0.414225011664732
 'Dunkelflaute',de,Energiewende,#88ff88,#88ff88,1,0.3693947909511478
-'Geoengineering',de,Geo_Engineering,#00ffff,#00ffff,1,0.3469923400583125
 'Lithium Energiewende',de,Energiewende,#88ff88,#88ff88,1,0.323979666903094
 'Verkehrswende',de,Verkehrswende,#8888ff,#8888ff,1,0.3208092604250468
 'Batterieproduktion',de,Energiewende,#88ff88,#88ff88,1,0.3133932458765936
 'fossile Brennstoffe',de,Energiewende,#88ff88,#88ff88,2,0.305559828955516
 'Bioenergie',de,Energiewende,#88ff88,#88ff88,1,0.30491438918781
+'Geoengineering',de,Geo_Engineering,#00ffff,#00ffff,1,0.2952435190495656
 'Ökologie Klimawandel',de,Oekologie,#88ffff,#88ffff,1,0.2788264930058565
 'Spitzenlast Energiewende',de,Energiewende,#88ff88,#88ff88,1,0.257745946165203
 'Klimawandel',de,Klimawandel,#ff0000,#ff0000,3,0.2371006373278845
@@ -34,4 +34,4 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Kernkraft Energiewende',de,Energiewende,#88ff88,#88ff88,1,0.0980020384183567
 'Urbane Hitzeinsel',de,Urbane_Hitzeinsel,#ff00ff,#ff00ff,1,0.0874873426856714
 'Tipping Points Klimawandel',de,Tipping_Points,#ffff88,#ffff88,1,0.0563135097114703
-'Fracking Energiewende',de,Energiewende,#88ff88,#88ff88,1,0.028167721977684763
+'Fracking Energiewende',de,Energiewende,#88ff88,#88ff88,1,0.0281677219776847
